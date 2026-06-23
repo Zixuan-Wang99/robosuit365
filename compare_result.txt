@@ -1,0 +1,3 @@
+=== Comparing model.xml files ===
+
+=== Empty model.xml in BAD dir ===
